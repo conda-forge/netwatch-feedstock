@@ -1,5 +1,5 @@
 context:
-  version: "1.0.0"
+  version: "1.0.2"
 
 package:
   name: netwatch
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/matthart1983/netwatch/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 3cf1616c734b51864f16d2672c3f53a983af9055a58a153584ad4ab98cdb55ec
+  sha256: aafff3b8e81433510421ab19d15df308df7c5979d01120d64d3c17eee7cefa25
 
 build:
   number: 0
